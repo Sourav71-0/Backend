@@ -1,0 +1,21 @@
+{
+  "TESTGROUP": {
+    "salt": "61c2ece8615b40f03292829b217e870f",
+    "hash": "14566964f9c9c98055a5858e51ac2d10a06dc85f8c9966be650ed763858ee7b9bed48b612ef81a270ed0714300f052b2dec0efe83807b897e36626ba00d6efe3",
+    "members": [
+      "Alice",
+      "Bob"
+    ],
+    "expenses": [],
+    "settlements": [
+      {
+        "id": "1788013288352-25cb92d508fce8",
+        "from": "Alice",
+        "to": "Bob",
+        "amount": 150,
+        "note": "Groceries",
+        "ts": 1788013288352
+      }
+    ]
+  }
+}
